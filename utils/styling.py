@@ -990,7 +990,7 @@ def render_footer(city: str = "Hyderabad"):
             </div>
             <div class="footer-col">
               <div class="footer-col-label">Project</div>
-              <a href="https://github.com/" target="_blank">GitHub Repo</a>
+              <a href="https://github.com/Sohailkhan2/" target="_blank">GitHub Repo</a>
               <span class="footer-col-item">Built with Streamlit</span>
             </div>
           </div>
