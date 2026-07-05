@@ -1,0 +1,43 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Editor / IDE ----------
+.vscode/
+.idea/
+*.swp
+
+# ---------- Model artifacts (uncomment if these are large or regenerable) ----------
+# models/*.pkl
+# models/*.joblib
+
+# ---------- Logs ----------
+*.log
+
+# ---------- Env / secrets ----------
+.env
+.env.*
